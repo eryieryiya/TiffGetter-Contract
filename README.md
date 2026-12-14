@@ -1,3 +1,6 @@
+> **此组件已迁入 TiffGetter 主仓库。** 后续开发和问题跟踪集中在主仓库。
+> [新目录](https://github.com/eryieryiya/TiffGetter/tree/main/python) · [预览发布](https://github.com/eryieryiya/TiffGetter/releases/tag/monorepo-preview.1)
+
 # TiffGetter-Contract
 
 这是 **库，不是应用**。`tiffgetter` 提供 v1 契约对象与无界面的影像抓取客户端，不包含 CLI、GUI、tkinter 或桌面打包入口。
